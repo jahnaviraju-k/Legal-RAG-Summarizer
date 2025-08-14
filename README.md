@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 🧾 Legal Document Summarizer with RAG + GPT
 
 A Streamlit-based AI tool that helps users quickly summarize lengthy legal documents, extract key clauses, and flag risky sections. Built using Retrieval-Augmented Generation (RAG) with OpenAI's GPT and Sentence-BERT for embedding.
@@ -44,6 +44,6 @@ A Streamlit-based AI tool that helps users quickly summarize lengthy legal docum
 git clone https://github.com/yourusername/your-repo-name.git
 cd your-repo-name
 pip install -r requirements.txt
-=======
-# legal-rag-summarizer
->>>>>>> d40f11998d9035dd3248fa17cf38d222b98f1bc8
+
+
+
